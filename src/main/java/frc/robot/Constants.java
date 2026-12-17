@@ -77,7 +77,7 @@ public final class Constants {
   }
 
   public static final class OIConstants {
-    public static final int kDriverControllerPort = 2;
+    public static final int kDriverControllerPort = 0; // switch to 2 to use Xbox Controller!!!
     public static final double kDriveDeadband = 0.05;
   }
 
